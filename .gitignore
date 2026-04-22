@@ -1,0 +1,48 @@
+# Build directories
+/build/
+/out/
+
+# CMake generated files
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+CMakeFiles/
+*.cmake.user
+CMakeUserPresets.json
+
+# Visual Studio / MSBuild artifacts
+*.sln
+*.slnx
+*.vcxproj*
+*.vcproj*
+*.filters
+*.user
+*.suo
+*.ipch
+*.pdb
+*.ilk
+*.idb
+*.obj
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.opendb
+*.VC.db
+
+# Binaries and libraries
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Runtime logs
+/logs/
+
+# VS Code local settings
+.vscode/
+
+# OS metadata
+Thumbs.db
+Desktop.ini
